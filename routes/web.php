@@ -16,3 +16,4 @@ Route::post('/artista/salvar', [ArtistaController::class, 'store'])->name('artis
 // Rotas de Música
 Route::get('/musica/cadastrar', [MusicaController::class, 'show'])->name('musica.show');
 Route::post('/musica/salvar', [MusicaController::class, 'store'])->name('musica.store');
+
